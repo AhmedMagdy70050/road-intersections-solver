@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Intersections Solver for Autodesk Civil 3D</title>
+<meta name="description" content="Find where roads cross in Civil 3D, check their levels, link the junctions and build the intersection corridors.">
+<link rel="icon" href="img/icon.png">
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 0; color: #1f2937; line-height: 1.55; }
+  header { background: #14263f; color: #fff; padding: 36px 20px; }
+  header > div, main, footer { max-width: 900px; margin: 0 auto; }
+  header > div { display: flex; gap: 20px; align-items: center; }
+  header img { width: 72px; height: 72px; flex: none; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+  header p { margin: 0; color: #c9d7e8; }
+  main { padding: 28px 20px; }
+  h2 { font-size: 21px; margin: 36px 0 6px; }
+  p { margin: 0 0 12px; max-width: 70ch; }
+  main img { max-width: 100%; height: auto; border: 1px solid #d9dde3; border-radius: 6px; display: block; margin-top: 12px; }
+  a { color: #1c5897; }
+  footer { padding: 18px 20px 40px; border-top: 1px solid #d9dde3; color: #5b6472; font-size: 14px; }
+</style>
+</head>
+<body>
+<header><div>
+  <img src="img/icon.png" alt="">
+  <div>
+    <h1>Road Intersections Solver</h1>
+    <p>A plug-in for Autodesk Civil 3D, by Magdy Roads</p>
+  </div>
+</div></header>
+<main>
+<p>Road Intersections Solver handles the junctions of a whole road network in Civil 3D. It finds where the roads cross,
+checks their levels, links the junctions and builds the corridors on the curb returns. It works on the alignments, profiles
+and assemblies you already have in the drawing.</p>
+<img src="img/4_corridors_result.png" width="1307" height="687" alt="Plan of a road network with an intersection corridor at every junction">
+
+<h2>Levels Checker</h2>
+<p>Finds every crossing between the alignments you select and compares the design profiles of both roads there. The table shows
+the stations, the levels and the difference, and you can zoom to a crossing, label it or mark the problems in the drawing.</p>
+<img src="img/1_levels_checker.png" width="1167" height="671" alt="Levels Checker window with a table of crossings">
+
+<h2>Profiles Linker</h2>
+<p>Choose the main roads, then tie each junction with a dynamic Civil 3D Intersection, so the side road follows when the main
+road changes. Link one junction, the selected ones or all that are ready.</p>
+<img src="img/2_profiles_linker.png" width="1251" height="674" alt="Profiles Linker window with a table of junctions">
+
+<h2>Corridors Creator</h2>
+<p>Builds one corridor per junction on its curb returns, roundabouts included. Analyze shows every junction in a table before
+anything is created, and one UNDO removes the whole run.</p>
+<img src="img/3_corridors_creator.png" width="570" height="418" alt="Corridors Creator window">
+
+<h2>Requirements</h2>
+<p>Autodesk Civil 3D 2025, 2026 or 2027 on 64-bit Windows. It does not run in plain AutoCAD.</p>
+
+<h2>Availability</h2>
+<p>Road Intersections Solver is being prepared for the Autodesk App Store. The link will be added here when it is published.</p>
+</main>
+<footer>
+<p><a href="privacy.html">Privacy policy</a></p>
+<p>&copy; 2026 Magdy Roads. Autodesk, AutoCAD and Civil 3D are trademarks of Autodesk, Inc. This plug-in is not made or endorsed by Autodesk.</p>
+</footer>
+</body>
+</html>
